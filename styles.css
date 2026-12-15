@@ -540,7 +540,7 @@ body {
 }
 
 .imageDiv:hover {
-  transform: scale(2); /* Adjust 1.8 (180%) to whatever size feels right */
+  transform: scale(2.5); /* Adjust 1.8 (180%) to whatever size feels right */
   box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.5); /* Adds depth when floating */
   cursor: zoom-in;
 }
