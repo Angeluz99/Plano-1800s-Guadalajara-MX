@@ -531,6 +531,19 @@ body {
   border-radius: 0.4rem;
 }
 
+.imageDiv {
+  /* Keep your existing properties, and add: */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform-origin: top left; /* Grows downward and to the right so it doesn't get cut off at the top/left edges */
+  position: relative;
+  z-index: 1020; /* Ensures it sits above the text and close button when enlarged */
+}
+
+.imageDiv:hover {
+  transform: scale(2); /* Adjust 1.8 (180%) to whatever size feels right */
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.5); /* Adds depth when floating */
+  cursor: zoom-in;
+}
 .tooltip .texts {
   flex-grow: 1;
   overflow: hidden;
